@@ -7,9 +7,9 @@
   <text x="32" y="120" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#8b949e">internships and freelance.</text>
   <line x1="32" y1="152" x2="848" y2="152" stroke="#30363d" stroke-width="1"/>
   <text x="32" y="178" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" letter-spacing="1.4" fill="#8b949e">REPOSITORIES</text>
-  <text x="32" y="206" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#e6edf3">34</text>
+  <text x="32" y="206" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#e6edf3">35</text>
   <text x="195.2" y="178" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" letter-spacing="1.4" fill="#8b949e">STARS EARNED</text>
-  <text x="195.2" y="206" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#e6edf3">1</text>
+  <text x="195.2" y="206" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#e6edf3">35</text>
   <text x="358.4" y="178" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" letter-spacing="1.4" fill="#8b949e">FORKS</text>
   <text x="358.4" y="206" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#e6edf3">0</text>
   <text x="521.5999999999999" y="178" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" letter-spacing="1.4" fill="#8b949e">FOLLOWERS</text>
@@ -19,25 +19,25 @@
   <line x1="32" y1="228" x2="848" y2="228" stroke="#30363d" stroke-width="1"/>
   <rect x="32" y="246" width="816" height="10" rx="5" fill="#21262d"/>
   <defs><clipPath id="gh-card-langbar"><rect x="32" y="246" width="816" height="10" rx="5"/></clipPath></defs>
-  <g clip-path="url(#gh-card-langbar)"><rect x="32" y="246" width="493" height="10" fill="#e34c26"/><rect x="525" y="246" width="317" height="10" fill="#f1e05a"/><rect x="842" y="246" width="6" height="10" fill="#563d7c"/></g>
+  <g clip-path="url(#gh-card-langbar)"><rect x="32" y="246" width="492" height="10" fill="#e34c26"/><rect x="524" y="246" width="318" height="10" fill="#f1e05a"/><rect x="842" y="246" width="6" height="10" fill="#563d7c"/></g>
   <circle cx="36" cy="270" r="4" fill="#e34c26"/>
-  <text x="46" y="274" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">HTML 60.4%</text>
+  <text x="46" y="274" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">HTML 60.3%</text>
   <circle cx="134" cy="270" r="4" fill="#f1e05a"/>
-  <text x="144" y="274" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">JavaScript 38.9%</text>
+  <text x="144" y="274" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">JavaScript 39.0%</text>
   <circle cx="271.6" cy="270" r="4" fill="#563d7c"/>
   <text x="281.6" y="274" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">CSS 0.7%</text>
   <line x1="32" y1="292" x2="848" y2="292" stroke="#30363d" stroke-width="1"/>
   <text x="32" y="316" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" letter-spacing="1.4" fill="#8b949e">TOP REPOSITORIES</text>
-  <text x="848" y="340" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">★ 1</text>
+  <text x="848" y="340" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">★ 2</text>
   <text x="32" y="340" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="13" fill="#58a6ff">Fares-mahmoud-profile</text>
   <text x="238" y="340" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#8b949e">Digital business card for Fares Mahmoud, AI-assisted developer</text>
-  <text x="848" y="368" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">★ 0</text>
+  <text x="848" y="368" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">★ 1</text>
   <text x="32" y="368" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="13" fill="#58a6ff">Abou-El-Refaie</text>
   <text x="238" y="368" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#8b949e">Arabic/English restaurant menu demo with a WhatsApp order draft</text>
-  <text x="848" y="396" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">★ 0</text>
+  <text x="848" y="396" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">★ 1</text>
   <text x="32" y="396" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="13" fill="#58a6ff">age-calculator1</text>
   <text x="238" y="396" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#8b949e">Age calculator that works out your age to the second (static site)</text>
-  <text x="848" y="424" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">★ 0</text>
+  <text x="848" y="424" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#d29922">★ 1</text>
   <text x="32" y="424" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="13" fill="#58a6ff">Apply-lobby</text>
   <text x="238" y="424" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#8b949e">Tool that adds an online Firebase lobby to the Chess site</text>
   <text x="32" y="458" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#8b949e">gh-card · github.com/faresdief · 2026-12-28</text>
