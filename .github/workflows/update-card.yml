@@ -1,0 +1,38 @@
+name: Update profile card
+
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  card:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Generate the card
+        run: node bin/gh-card.js --user "${{ github.repository_owner }}" --out .
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit the refreshed card
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add gh-card.svg gh-card.md
+          if git diff --staged --quiet; then
+            echo "Card is already up to date."
+          else
+            git commit -m "chore: refresh profile card"
+            git push
+          fi

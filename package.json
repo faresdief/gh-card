@@ -1,0 +1,35 @@
+{
+  "name": "gh-card",
+  "version": "1.0.0",
+  "description": "Turn a GitHub profile into an SVG card and a Markdown block, using the GitHub REST API.",
+  "type": "module",
+  "bin": {
+    "gh-card": "bin/gh-card.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node bin/gh-card.js"
+  },
+  "keywords": [
+    "github",
+    "github-api",
+    "profile",
+    "svg",
+    "card",
+    "cli"
+  ],
+  "author": "Fares Mahmoud (https://github.com/faresdief)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faresdief/gh-card.git"
+  }
+}
